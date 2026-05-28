@@ -1,0 +1,6 @@
+{
+  "name": "Pioneer Tech",
+  "description": "Application portative professionnelle pour les commerciaux terrain de Pioneer Tech avec calcul de commission temps réel et synchronisation hors-ligne native.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
